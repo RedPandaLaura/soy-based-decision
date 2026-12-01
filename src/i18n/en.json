@@ -1,0 +1,5 @@
+{
+  "header": { "logoAlt": "Three head soy" },
+  "theme": { "dark": "Dark theme" },
+  "notFound": { "message": "Page not found." }
+}

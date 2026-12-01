@@ -22,7 +22,7 @@
     ],
     "note": [],
     "tag": ["hot", "soup"],
-    "effort": "normal"
+    "effort": "chill"
   },
   {
     "id": "pasta-zucca",
@@ -54,5 +54,39 @@
     "tag": ["pasta"],
     "effort": "normal"
 
-  }
+  },
+  {
+  "id": "risotto-zucca-speck",
+  "title": "Risotto alla zucca con cubetti di speck",
+  "ingredients": [
+    "160 g di riso Carnaroli",
+    "400 g di zucca (peso lordo, circa 300 g pulita)",
+    "140g cubetti vegani gusto speck",
+    "1 scalogno",
+    "2 cucchiai di olio extravergine d'oliva",
+    "50 ml di vino bianco secco",
+    "700 ml di brodo vegetale caldo",
+    "20 g di burro",
+    "30 g di parmigiano grattugiato",
+    "qualche foglia di salvia o un rametto di rosmarino",
+    "sale e pepe nero q.b."
+  ],
+  "steps": [
+    "Elimina buccia, semi e filamenti dalla zucca e tagliala a cubetti di circa 1,5 cm. Cuocila a vapore per 10-12 minuti, finché è morbida ma non sfatta.",
+    "Frulla metà della zucca con un cucchiaio di brodo fino a ottenere una purea liscia. Tieni da parte l'altra metà a cubetti.",
+    "Trita finemente lo scalogno e tieni il brodo in caldo su un fornello a fuoco basso.",
+    "In una padella antiaderente senza olio rosola i cubetti vegani a fuoco medio per 5-6 minuti, finché sono dorati e croccanti. Tienine da parte un terzo per la decorazione finale.",
+    "In una casseruola scalda l'olio con lo scalogno e la salvia e fai appassire a fuoco medio-basso per 3-4 minuti. Unisci il riso e tostalo per 2 minuti, mescolando, finché i chicchi diventano lucidi. Sfuma con il vino bianco e lascia evaporare.",
+    "Aggiungi un mestolo di brodo alla volta, versando il successivo solo quando il precedente è quasi assorbito, e mescola spesso.",
+    "Dopo circa 8 minuti aggiungi la purea di zucca e i due terzi dei cubetti vegani e continua la cottura con il brodo.",
+    "Negli ultimi 3 minuti unisci i cubetti di zucca, mescolando delicatamente per non romperli. In tutto il riso cuoce circa 16-18 minuti.",
+    "Quando il riso è al dente e ancora all'onda, togli dal fuoco ed elimina la salvia. Aggiungi burro freddo e parmigiano, mescola energicamente e lascia riposare coperto per 2 minuti.",
+    "Servi con i cubetti croccanti tenuti da parte e una macinata di pepe."
+  ],
+  "note": [
+      "Si può sostituire il parmigiano con il lievito alimentare"
+    ],
+    "tag": ["risotto"],
+    "effort": "normal"
+}
 ]

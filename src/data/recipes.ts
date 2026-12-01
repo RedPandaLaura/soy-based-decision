@@ -3,7 +3,10 @@ export interface Recipe {
   title: string
   ingredients: string[]
   steps: string[]
-  note: string[]
+  note?: string[]
+  tag?: string[]
+  effort: string
+  
 }
 
 import data from './recipes.json'
